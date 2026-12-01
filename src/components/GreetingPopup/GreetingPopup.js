@@ -74,6 +74,7 @@ const GreetingPopup = () => {
             {/* Close button */}
             <button
               onClick={() => setIsClosing(true)}
+              aria-label="Close welcome dialog"
               className={`absolute top-3 right-3 z-[99999999] text-black dark:text-white hover:text-white dark:hover:text-black`}
             >
               <RiCloseLargeLine size={18} />

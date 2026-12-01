@@ -82,9 +82,9 @@ const WelcomeReadMe = ({ welcome }) => {
           </Link>
         </div>
         <div className="w-full mt-6 mb-4 border-b border-accent-border pb-1 max-md:px-4">
-          <h4 className="font-semibold max-[375px]:text-[20px]">
+          <h3 className="font-semibold max-[375px]:text-[20px]">
             {stackTitle}
-          </h4>
+          </h3>
         </div>
         <div className="w-full flex justify-start gap-2 md:gap-3 flex-wrap max-md:px-4">
           {skillsRef.map((skill, index) => (
