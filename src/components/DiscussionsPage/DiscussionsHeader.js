@@ -14,12 +14,8 @@ const DiscussionsHeader = ({ discussionContent }) => {
   //destructure content from discussion
   const { title, myName, startedConversationText, category } =
     discussionContent;
-  // Generate a unique discussion number based on the current date (MMDD format)
-  const date = new Date();
-  const discussionNumber = `#${String(date.getMonth() + 1).padStart(
-    2,
-    "0"
-  )}${String(date.getDate()).padStart(2, "0")}`;
+  // Fixed seeded-thread label; a date would differ between static build and browser time.
+  const discussionNumber = "#0101";
 
   return (
     <div className="w-full max-w-[1216px] flex flex-col items-start gap-2 max-md:bg-bg-mobile-primary max-md:p-4 max-md:border-b border-accent-border">

@@ -34,11 +34,8 @@ const FixedBar = ({
   //destructure content from discussion
   const { title, myName, startedConversationText, category } =
     discussionContent;
-  const date = new Date();
-  const discussionNumber = `#${String(date.getMonth() + 1).padStart(
-    2,
-    "0"
-  )}${String(date.getDate()).padStart(2, "0")}`;
+  // Keep in sync with DiscussionsHeader so the sticky bar cannot show a different number.
+  const discussionNumber = "#0101";
 
   const [isVisible, setIsVisible] = useState(false);
 
