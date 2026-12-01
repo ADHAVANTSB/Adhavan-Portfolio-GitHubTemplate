@@ -5,28 +5,41 @@ dotenv.config();
 
 /** @type {import('next').NextConfig} */
 
+const isGitHubPages = process.env.GITHUB_PAGES === "true";
+const pagesBasePath = "/Adhavan-Portfolio-GitHubTemplate";
+
 const nextConfig = {
   reactStrictMode: true,
   outputFileTracingRoot: path.resolve("."),
   turbopack: { root: path.resolve(".") },
-  async headers() {
-    return [
-      {
-        source: "/:path*",
-        headers: [
-          { key: "X-Content-Type-Options", value: "nosniff" },
-          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
-          { key: "X-Frame-Options", value: "DENY" },
-          {
-            key: "Permissions-Policy",
-            value: "camera=(), microphone=(), geolocation=()",
-          },
-        ],
-      },
-    ];
-  },
+  ...(isGitHubPages
+    ? {
+        output: "export",
+        basePath: pagesBasePath,
+        trailingSlash: true,
+      }
+    : {
+        async headers() {
+          return [
+            {
+              source: "/:path*",
+              headers: [
+                { key: "X-Content-Type-Options", value: "nosniff" },
+                { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+                { key: "X-Frame-Options", value: "DENY" },
+                {
+                  key: "Permissions-Policy",
+                  value: "camera=(), microphone=(), geolocation=()",
+                },
+              ],
+            },
+          ];
+        },
+      }),
   productionBrowserSourceMaps: false,
-  images: {
+  images: isGitHubPages
+    ? { unoptimized: true }
+    : {
     remotePatterns: [
       {
         protocol: "https",

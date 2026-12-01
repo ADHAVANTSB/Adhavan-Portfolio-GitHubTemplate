@@ -3,26 +3,14 @@
 // a database that has not been configured yet.
 
 import { PrismaClient } from "@prisma/client";
+import { seedComments } from "@/data/seedComments";
 
 const dbEnabled = Boolean(process.env.DATABASE_URL);
 const prisma = dbEnabled ? new PrismaClient() : null;
 
 const globalStore = (globalThis.__adhavanComments ??= {
   nextId: 2,
-  comments: [
-    {
-      id: 1,
-      name: "Adhavan T S B",
-      avatar: null,
-      content:
-        "Welcome to the discussion. Ask about a project, the stack, or a note on this site. Be specific and kind, and include enough context to reproduce a problem.",
-      parentId: null,
-      createdAt: "2026-01-01T00:00:00.000Z",
-      reactions: {},
-      isAuthor: true,
-      isTopComment: true,
-    },
-  ],
+  comments: seedComments,
 });
 const recentPosts = (globalThis.__adhavanCommentRate ??= new Map());
 

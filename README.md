@@ -116,6 +116,8 @@ Results from the final local production build are recorded in [`docs/TESTING.md`
 
 ## Deployment
 
+### Full app (Node host)
+
 1. Set `NEXT_PUBLIC_BASE_URL` to the production URL.
 2. Add the optional integration variables you intend to use.
 3. Run `npm run build` and deploy the Next.js app (Vercel or any Node host).
@@ -125,6 +127,14 @@ Results from the final local production build are recorded in [`docs/TESTING.md`
 node node_modules/prisma/build/index.js generate
 node node_modules/prisma/build/index.js db push
 ```
+
+### GitHub Pages (static preview)
+
+The included workflow publishes a static export for this repository:
+
+<https://adhavantsb.github.io/Adhavan-Portfolio-GitHubTemplate/>
+
+Push to `main` to trigger it. `npm run build:pages` sets the repository base path, omits API routes and writes `out/`. The static export keeps the full interface, but server-backed discussions, AI, contact delivery and quota cannot run there. The contact form stays disabled with an honest notice; existing discussion seed data is shown; AI requests fail with the configured unavailable state. Use a Node host if you need those integrations.
 
 ## Licence and attribution
 

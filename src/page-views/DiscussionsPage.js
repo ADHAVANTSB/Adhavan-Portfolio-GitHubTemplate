@@ -9,6 +9,7 @@ import DiscussionSideBar from "@/components/DiscussionsPage/DiscussionSideBar";
 import FixedBar from "@/components/DiscussionsPage/FixedBar";
 import { useLanguage } from "@/context/LanguageContext";
 import discussionsTranslations from "@/translations/discussions";
+import { seedComments } from "@/data/seedComments";
 
 /**
  * Discussions Page
@@ -42,8 +43,11 @@ const DiscussionsPage = ({ discussionContent, generalInfoContent, error }) => {
 
         setDbError(false);
       } catch (err) {
-        console.error("Error fetching comments:", err);
-        setDbError(true);
+        // Static builds have no API route; keep the discussion readable with the seed thread.
+        console.warn("Comments API unavailable, showing seed thread.");
+        setTopComment(seedComments.find((comment) => comment.isTopComment) ?? null);
+        setNormalComments(seedComments);
+        setDbError(false);
       } finally {
         setLoading(false);
       }

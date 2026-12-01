@@ -1,5 +1,7 @@
 import { fetchProjectSlugs, fetchBlogPostSlugs } from "@/utils/fetchCMSContent";
 
+export const dynamic = "force-static";
+
 export async function GET() {
   let baseUrl = (
     process.env.NEXT_PUBLIC_BASE_URL || "http://localhost:3000"

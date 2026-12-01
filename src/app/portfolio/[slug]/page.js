@@ -1,11 +1,10 @@
-export const dynamic = "force-dynamic";
+
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import Loading from "@/components/Loading/Loading";
 import ErrorMessage from "@/components/ErrorMessage/ErrorMessage";
 import ProjectDetailsPage from "@/page-views/ProjectDetailsPage";
 import { fetchProject, fetchProjectSlugs } from "@/utils/fetchCMSContent";
-import { getAssetUrl } from "@/utils/imageUtils";
 import { getCurrentLanguageServer } from "@/utils/getCurrentLanguageServer";
 import metadataFallbacks from "@/translations/metadataFallbacks";
 
@@ -49,7 +48,10 @@ export async function generateMetadata({ params }) {
     };
   }
 
-  const ogImage = getAssetUrl(project.mainImage) || "/images/og-image.jpg";
+  const imageUrl = project.mainImage?.fields?.file?.url || "/images/og-image.jpg";
+  const ogImage = /^https?:\/\//.test(imageUrl)
+    ? imageUrl
+    : `${baseUrl}${imageUrl}`;
 
   return {
     metadataBase,

@@ -8,6 +8,12 @@
  * These functions are needed for bypassing the nested data returned by Contentful CMS, so the images can be accessed quickly
  */
 
+const basePath = (process.env.NEXT_PUBLIC_BASE_PATH || "").replace(/\/$/, "");
+
+function withBasePath(url) {
+  return url.startsWith("/") ? `${basePath}${url}` : url;
+}
+
 export function getOptimizedImageUrl(asset, width = 1920) {
   if (!asset.fields?.file?.url) {
     return "";
@@ -27,7 +33,7 @@ export function getOptimizedImageUrl(asset, width = 1920) {
 
   // Local assets are served from /public and need no CDN parameters.
   if (urlString.startsWith("/")) {
-    return urlString;
+    return withBasePath(urlString);
   }
 
   // Remove any leading '//' from the URL
@@ -61,7 +67,7 @@ export function getAssetUrl(asset) {
 
   // Local assets are already root-relative.
   if (urlString.startsWith("/")) {
-    return urlString;
+    return withBasePath(urlString);
   }
 
   // Remove any leading '//' from the URL
