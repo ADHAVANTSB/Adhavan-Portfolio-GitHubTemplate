@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0d1117"/>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <defs>
+    <pattern id="g" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#30363d" stroke-width="1" opacity=".35"/></pattern>
+  </defs>
+  <rect x="56" y="56" width="1088" height="518" rx="24" fill="#0f151d" stroke="#30363d"/>
+  <g transform="translate(96 96)">
+    <rect width="64" height="64" rx="14" fill="#7c8cff"/>
+    <text x="32" y="45" text-anchor="middle" font-family="Georgia, serif" font-size="40" font-weight="700" fill="#fff">A</text>
+  </g>
+  <text x="184" y="142" font-family="ui-monospace, monospace" font-size="22" fill="#8b949e" letter-spacing="4">ADHAVAN T S B</text>
+  <text x="96" y="272" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" fill="#e6edf3">Full stack developer.</text>
+  <text x="96" y="344" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" fill="#7c8cff">Useful data. Calm interfaces.</text>
+  <text x="96" y="404" font-family="ui-monospace, monospace" font-size="22" fill="#8b949e">.NET · Angular · Azure · SQL Server · Fabric</text>
+  <line x1="96" y1="456" x2="1104" y2="456" stroke="#30363d"/>
+  <text x="96" y="516" font-family="ui-monospace, monospace" font-size="20" fill="#3fb950">Chennai, India</text>
+  <text x="1104" y="516" text-anchor="end" font-family="ui-monospace, monospace" font-size="20" fill="#8b949e">github.com/ADHAVANTSB</text>
+</svg>

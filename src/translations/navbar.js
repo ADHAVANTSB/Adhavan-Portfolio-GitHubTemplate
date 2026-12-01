@@ -1,0 +1,126 @@
+const navbarTranslations = {
+  en: {
+    links: {
+      welcome: "Welcome",
+      portfolio: "Portfolio",
+      writings: "Writings",
+      devQuiz: "Dev Quiz",
+      discussions: "Discussions",
+      contact: "Get in Touch",
+      manuPilot: "ATSB AI",
+      about: "About this Website",
+      resume: "Resume",
+    },
+    searchBarPlaceholder: {
+      part1: "Type",
+      part2: "to search",
+    },
+    tooltips: {
+      quickChat: "Quick chat with ATSB AI",
+      immersive: "Immersive conversation with ATSB AI",
+      light: "Switch to light mode",
+      dark: "Switch to dark Mode",
+    },
+    sideMenu: {
+      light: "Light",
+      dark: "Dark",
+      settings: "Settings",
+      explore: "Explore",
+      connect: "Connect with me",
+      other: "Other",
+      aiChat: "AI Chat",
+      loadFail: "Failed to load...",
+      sentence:
+        "Built in the open. The source is public if you want to see how any of it works.",
+    },
+    searchFeature: {
+      placeholder: "Search this website...",
+      links: {
+        immersive: "Immersive",
+        quickChat: "Quick Chat",
+        sitemap: "Site Map XML",
+      },
+      titles: {
+        projects: "Projects",
+        blog: "Blog Posts",
+        manuPilot: "ATSB AI",
+        papers: "Academic Papers",
+        pages: "Pages",
+        other: "Other",
+      },
+      labels: {
+        jump: "Jump to",
+        read: "Read it",
+        chat: "Start conversation",
+        visit: "Visit",
+        open: "Open",
+        download: "Download",
+      },
+      noResults: "No results found.",
+    },
+  },
+  it: {
+    links: {
+      welcome: "Benvenuto",
+      portfolio: "Portfolio",
+      writings: "Articoli",
+      devQuiz: "Quiz Dev",
+      discussions: "Discussioni",
+      contact: "Contatti",
+      manuPilot: "ATSB AI",
+      about: "Info sul Sito",
+      resume: "Curriculum",
+    },
+    searchBarPlaceholder: {
+      part1: "Digita",
+      part2: "per cercare",
+    },
+    tooltips: {
+      quickChat: "Chat Veloce con ATSB AI",
+      immersive: "Chat immersiva con ATSB AI",
+      light: "Cambia il tema",
+      dark: "Cambia il tema",
+    },
+    sideMenu: {
+      light: "Chiaro",
+      dark: "Scuro",
+      settings: "Preferenze",
+      explore: "Esplora",
+      connect: "Connettiti",
+      other: "Altro",
+      aiChat: "Chat IA",
+      loadFail: "Impossibile caricare...",
+      copySuccess: "Copied to clipboard.",
+      copyFail: "Failed to copy. Sorry!",
+      sentence:
+        "Costruito apertamente. Il codice è pubblico se vuoi vedere come funziona.",
+    },
+    searchFeature: {
+      placeholder: "Cerca nel sito...",
+      links: {
+        immersive: "Immersivo",
+        quickChat: "Chat Veloce",
+        sitemap: "Mappa del Sito XML",
+      },
+      titles: {
+        projects: "Progetti",
+        blog: "Blog",
+        manuPilot: "ATSB AI",
+        papers: "Pubblicazioni academiche",
+        pages: "Pagine",
+        other: "Altro",
+      },
+      labels: {
+        jump: "Vai a",
+        read: "Leggi",
+        chat: "Apri la chat",
+        visit: "Visita",
+        open: "Apri",
+        download: "Scarica",
+      },
+      noResults: "Nessun risultato trovato.",
+    },
+  },
+};
+
+export default navbarTranslations;

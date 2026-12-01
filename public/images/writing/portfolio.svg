@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#30363d" stroke-width="1" opacity=".35"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2330"/><stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#fade)"/>
+  <rect width="100%" height="100%" fill="url(#grid)"/>
+  
+    <rect x="48" y="48" width="1104" height="704" rx="20" fill="#0f151d" stroke="#30363d"/>
+    <g transform="translate(84 84)">
+    <rect width="34" height="34" rx="7.48" fill="#7c8cff"/>
+    <text x="50%" y="54%" text-anchor="middle" dominant-baseline="middle" font-family="Georgia, serif" font-size="21.08" font-weight="700" fill="#fff">A</text>
+  </g>
+    <text x="132" y="108" font-family="ui-monospace, monospace" font-size="15" fill="#8b949e" letter-spacing="2">ATSB / CASE STUDY</text>
+    <text x="84" y="238" font-family="ui-monospace, monospace" font-size="16" fill="undefined" letter-spacing="2.5">NEXT.JS · SERVER COMPONENTS · PERFORMANCE</text>
+    <text x="84" y="318" font-family="Arial, Helvetica, sans-serif" font-size="70" font-weight="700" fill="#e6edf3">A portfolio without the JavaScript tax</text>
+    <line x1="84" y1="356" x2="1116" y2="356" stroke="#30363d"/>
+    
+      <g transform="translate(84 408)">
+        <rect width="1010" height="230" rx="14" fill="#111922" stroke="#30363d"/>
+        <rect x="28" y="26" width="470" height="176" rx="10" fill="#0d1117" stroke="#30363d"/>
+        <rect x="28" y="26" width="470" height="34" rx="10" fill="#1b2430"/>
+        <circle cx="52" cy="43" r="5" fill="#f778ba"/><circle cx="70" cy="43" r="5" fill="#d29922"/><circle cx="88" cy="43" r="5" fill="#3fb950"/>
+        <rect x="532" y="26" width="450" height="80" rx="10" fill="#0d1117" stroke="#30363d"/>
+        <rect x="532" y="122" width="216" height="80" rx="10" fill="#0d1117" stroke="#30363d"/>
+        <rect x="766" y="122" width="216" height="80" rx="10" fill="#0d1117" stroke="#30363d"/>
+        <text x="48" y="92" font-family="ui-monospace, monospace" font-size="13" fill="#8b949e">server component</text>
+        <text x="48" y="120" font-family="ui-monospace, monospace" font-size="13" fill="#3fb950">→ static HTML</text>
+        <text x="552" y="74" font-family="ui-monospace, monospace" font-size="13" fill="#7c8cff">client islands</text>
+      </g>
+    <text x="84" y="708" font-family="ui-monospace, monospace" font-size="14" fill="#8b949e">Abstract cover — not a product screenshot</text>
+    <text x="1116" y="708" text-anchor="end" font-family="ui-monospace, monospace" font-size="14" fill="undefined">ADHAVAN T S B</text>
+  
+</svg>

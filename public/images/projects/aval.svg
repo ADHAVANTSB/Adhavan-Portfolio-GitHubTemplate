@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#30363d" stroke-width="1" opacity=".35"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2330"/><stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#fade)"/>
+  <rect width="100%" height="100%" fill="url(#grid)"/>
+  
+    <rect x="48" y="48" width="1104" height="704" rx="20" fill="#0f151d" stroke="#30363d"/>
+    <g transform="translate(84 84)">
+    <rect width="34" height="34" rx="7.48" fill="#7c8cff"/>
+    <text x="50%" y="54%" text-anchor="middle" dominant-baseline="middle" font-family="Georgia, serif" font-size="21.08" font-weight="700" fill="#fff">A</text>
+  </g>
+    <text x="132" y="108" font-family="ui-monospace, monospace" font-size="15" fill="#8b949e" letter-spacing="2">ATSB / CASE STUDY</text>
+    <text x="84" y="238" font-family="ui-monospace, monospace" font-size="16" fill="#f778ba" letter-spacing="2.5">BILINGUAL AI · ENGLISH / தமிழ் · SPEECH</text>
+    <text x="84" y="318" font-family="Arial, Helvetica, sans-serif" font-size="70" font-weight="700" fill="#e6edf3">Aval</text>
+    <line x1="84" y1="356" x2="1116" y2="356" stroke="#30363d"/>
+    
+      <g transform="translate(84 408)">
+        <rect width="1010" height="230" rx="14" fill="#111922" stroke="#30363d"/>
+        <circle cx="150" cy="115" r="54" fill="none" stroke="#f778ba" stroke-width="2"/>
+        <circle cx="150" cy="115" r="34" fill="none" stroke="#f778ba" stroke-width="1" opacity=".5"/>
+        <rect x="250" y="86" width="8" height="58" rx="4" fill="#f778ba" opacity=".8"/>
+        <rect x="277" y="66" width="8" height="98" rx="4" fill="#7c8cff" opacity=".8"/>
+        <rect x="304" y="96" width="8" height="38" rx="4" fill="#7c8cff" opacity=".8"/>
+        <rect x="331" y="54" width="8" height="122" rx="4" fill="#f778ba" opacity=".8"/>
+        <rect x="358" y="82" width="8" height="66" rx="4" fill="#7c8cff" opacity=".8"/>
+        <rect x="385" y="100" width="8" height="30" rx="4" fill="#7c8cff" opacity=".8"/>
+        <rect x="412" y="62" width="8" height="106" rx="4" fill="#f778ba" opacity=".8"/>
+        <rect x="439" y="90" width="8" height="50" rx="4" fill="#7c8cff" opacity=".8"/>
+        <rect x="466" y="72" width="8" height="86" rx="4" fill="#f778ba" opacity=".8"/>
+        <rect x="493" y="102" width="8" height="26" rx="4" fill="#7c8cff" opacity=".8"/>
+        <rect x="520" y="58" width="8" height="114" rx="4" fill="#7c8cff" opacity=".8"/>
+        <rect x="547" y="88" width="8" height="54" rx="4" fill="#f778ba" opacity=".8"/>
+        <text x="42" y="40" font-family="ui-monospace, monospace" font-size="13" fill="#8b949e">LISTEN</text>
+        <text x="920" y="40" font-family="ui-monospace, monospace" font-size="13" fill="#8b949e">RESPOND</text>
+      </g>
+    <text x="84" y="708" font-family="ui-monospace, monospace" font-size="14" fill="#8b949e">Abstract cover — not a product screenshot</text>
+    <text x="1116" y="708" text-anchor="end" font-family="ui-monospace, monospace" font-size="14" fill="#f778ba">ADHAVAN T S B</text>
+  
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="680" viewBox="0 0 680 680">
+  <rect width="680" height="680" fill="#0d1117"/>
+  <circle cx="340" cy="340" r="292" fill="none" stroke="#30363d" stroke-width="2"/>
+  <circle cx="340" cy="340" r="248" fill="#161b22" stroke="#7c8cff" stroke-width="3"/>
+  <circle cx="508" cy="176" r="26" fill="#3fb950" stroke="#0d1117" stroke-width="8"/>
+  <text x="340" y="408" text-anchor="middle" font-family="Georgia, serif" font-size="280" font-weight="700" fill="#e6edf3">A</text>
+  <text x="340" y="556" text-anchor="middle" font-family="ui-monospace, monospace" font-size="28" letter-spacing="12" fill="#8b949e">ATSB</text>
+</svg>

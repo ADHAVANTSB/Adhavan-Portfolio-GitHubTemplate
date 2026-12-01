@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#30363d" stroke-width="1" opacity=".35"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2330"/><stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#fade)"/>
+  <rect width="100%" height="100%" fill="url(#grid)"/>
+  
+    <rect x="48" y="48" width="1104" height="704" rx="20" fill="#0f151d" stroke="#30363d"/>
+    <g transform="translate(84 84)">
+    <rect width="34" height="34" rx="7.48" fill="#7c8cff"/>
+    <text x="50%" y="54%" text-anchor="middle" dominant-baseline="middle" font-family="Georgia, serif" font-size="21.08" font-weight="700" fill="#fff">A</text>
+  </g>
+    <text x="132" y="108" font-family="ui-monospace, monospace" font-size="15" fill="#8b949e" letter-spacing="2">ATSB / CASE STUDY</text>
+    <text x="84" y="238" font-family="ui-monospace, monospace" font-size="16" fill="#d29922" letter-spacing="2.5">POWER BI · SQL SERVER · MICROSOFT FABRIC</text>
+    <text x="84" y="318" font-family="Arial, Helvetica, sans-serif" font-size="70" font-weight="700" fill="#e6edf3">Reporting Dashboard</text>
+    <line x1="84" y1="356" x2="1116" y2="356" stroke="#30363d"/>
+    
+      <g transform="translate(84 408)">
+        <rect width="1010" height="230" rx="14" fill="#111922" stroke="#30363d"/>
+        <text x="28" y="40" font-family="ui-monospace, monospace" font-size="13" fill="#8b949e">MONTHLY VIEW / OPERATIONS</text>
+        <rect x="42" y="138" width="58" height="68" rx="5" fill="#7c8cff" opacity=".45"/>
+        <rect x="150" y="96" width="58" height="110" rx="5" fill="#7c8cff" opacity=".5"/>
+        <rect x="258" y="114" width="58" height="92" rx="5" fill="#7c8cff" opacity=".55"/>
+        <rect x="366" y="52" width="58" height="154" rx="5" fill="#7c8cff" opacity=".6"/>
+        <rect x="474" y="80" width="58" height="126" rx="5" fill="#7c8cff" opacity=".65"/>
+        <rect x="582" y="28" width="58" height="178" rx="5" fill="#7c8cff" opacity=".7"/>
+        <rect x="690" y="58" width="58" height="148" rx="5" fill="#7c8cff" opacity=".75"/>
+        <rect x="798" y="10" width="58" height="196" rx="5" fill="#d29922" opacity=".95"/>
+        <line x1="28" y1="206" x2="980" y2="206" stroke="#30363d"/>
+        <text x="780" y="54" font-family="ui-monospace, monospace" font-size="11" fill="#d29922">ACTIVE PROJECT</text>
+      </g>
+    <text x="84" y="708" font-family="ui-monospace, monospace" font-size="14" fill="#8b949e">Abstract cover — not a product screenshot</text>
+    <text x="1116" y="708" text-anchor="end" font-family="ui-monospace, monospace" font-size="14" fill="#d29922">ADHAVAN T S B</text>
+  
+</svg>
