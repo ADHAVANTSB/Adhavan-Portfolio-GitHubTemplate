@@ -19,12 +19,25 @@ function restore() {
   }
 }
 
+function clearGenerated(name) {
+  const target = path.join(root, name);
+  if (!existsSync(target)) return;
+  try {
+    rmSync(target, { recursive: true, force: true });
+  } catch {
+    // OneDrive/antivirus can hold a file open on Windows. A rename lets the
+    // build continue with a fresh directory; stale copies are gitignored.
+    renameSync(target, `${target}.stale-${Date.now()}`);
+  }
+}
+
 moveAside("src/app/api", ".pages-api-disabled");
 moveAside("middleware.js", ".pages-middleware-disabled");
-rmSync(path.join(root, ".next"), { recursive: true, force: true });
-rmSync(path.join(root, "out"), { recursive: true, force: true });
 
 try {
+  clearGenerated(".next");
+  clearGenerated("out");
+
   const result = spawnSync(
     process.execPath,
     ["node_modules/next/dist/bin/next", "build"],

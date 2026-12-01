@@ -19,6 +19,8 @@
 
 # local test output
 /artifacts
+/out.stale-*
+/.next.stale-*
 
 
 # misc

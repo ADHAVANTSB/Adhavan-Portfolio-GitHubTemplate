@@ -26,7 +26,12 @@ const DiscussionsHeader = ({ discussionContent }) => {
       {/* Display discussion title with a unique number */}
       <h1 className="max-md:text-4xl max-md:font-bold">
         {title}{" "}
-        <span className="text-accent-icon font-light">{discussionNumber}</span>
+        <span
+          className="text-accent-icon font-light"
+          suppressHydrationWarning
+        >
+          {discussionNumber}
+        </span>
       </h1>
       {/* Display author's name, introductory text, and category */}
       <p className="text-sm text-accent-icon cursor-default">
